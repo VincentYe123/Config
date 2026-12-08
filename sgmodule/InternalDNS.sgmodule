@@ -1,0 +1,10 @@
+#!name=公司内网域名 DNS 映射
+#!desc=连上 OpenVPN 后指定公司内网域名走内网 DNS (192.168.135.1)
+
+[Host]
+*.wellspiking.ai = server:192.168.135.1
+*.westwell.cc = server:192.168.135.1
+*.qomolo.com = server:192.168.135.1
+*.westwell-lab.com = server:192.168.135.1
+*.westwell-research.com = server:192.168.135.1
+*.westwell-lab.info = server:192.168.135.1
